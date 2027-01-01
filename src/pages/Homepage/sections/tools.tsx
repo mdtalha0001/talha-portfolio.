@@ -32,7 +32,7 @@ export default function Tools() {
                     />
                 </div>
                 <div id="tools" className="w-280.25 max-md:w-fit max-md:grid-cols-1 grid grid-cols-2 justify-items-center gap-x-24.75 gap-y-5">
-                    <Tool Icon={FaReact} desc="UI Library for Javascript" title="React" strength="80" />
+                    <Tool Icon={FaReact} desc="UI Library for Javascript" title="React.js" strength="80" />
                     <Tool Icon={FaNodeJs} desc="Runtime for Javascript" title="Node.js" strength="80" />
                     <Tool Icon={SiExpress} desc="Framework for Node.js" title="Express.js" strength="90" />
                     <Tool Icon={SiPostgresql} desc="Schema based Database" title="PostgreSQL" strength="80" />

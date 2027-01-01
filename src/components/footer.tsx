@@ -43,14 +43,17 @@ export default function Footer() {
                             <motion.p transition={{ duration: 0.4 }} whileHover={{ backgroundColor: 'white', color: 'black' }} className='border max-md:hidden cursor-pointer px-1.5 py-0.5 mt-2.5'>PRIVACY POLICY</motion.p>
                         </div>
                         <div className='flex flex-col items-end gap-0.5 justify-end'>
-                            <NavLink to={'https://github.com/rxfranky'}>
+                            <NavLink to={'https://github.com/mdtalha0001'} target='_blank'>
                                 <FooterLink text='GITHUB' underLineW={71} />
                             </NavLink>
-                            <NavLink to={'https://x.com/mdtalha06'}>
+                            <NavLink to={'https://x.com/mdtalha06'} target='_blank'>
                                 <FooterLink text='X [TWITTER]' underLineW={129} />
                             </NavLink>
-                            <NavLink to={'https://www.linkedin.com/in/mdtalha0001'}>
+                            <NavLink to={'https://www.linkedin.com/in/mdtalha0001'} target='_blank'>
                                 <FooterLink text='LINKEDIN' underLineW={95} />
+                            </NavLink>
+                            <NavLink to={'https://enhancvresumes.com/74c5dccb?utm_medium=growth&utm_campaign=share-resume&utm_source=dynamic'} target='_blank'>
+                                <FooterLink text='RESUME' underLineW={71} />
                             </NavLink>
                             <motion.p transition={{ duration: 0.4 }} whileHover={{ backgroundColor: 'white', color: 'black' }} className='border max-md:hidden cursor-pointer px-1.5 py-0.5 mt-2.5'>TERMS & CONDITIONS</motion.p>
                         </div>
